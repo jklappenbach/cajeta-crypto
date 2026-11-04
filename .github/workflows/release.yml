@@ -20,7 +20,7 @@ permissions:
 
 env:
   # Raised to v0.44.0, the first release without the stdlib crypto (plan Unit 8).
-  CAJETA_VERSION: v0.50.0
+  CAJETA_VERSION: v0.51.0
 
 jobs:
   native:
